@@ -1,0 +1,51 @@
+application_id,name,email,ip_address,alert_level,reasons
+APP003,Usman Ali,test148@yopmail.com,39.47.181.10,HIGH,"impossible age, graduation year too early, temporary email, unusual pattern (Isolation Forest), far from normal group (K-Means)"
+APP029,Amna Khan,test971@yopmail.com,39.54.31.167,HIGH,"CGPA above 4.0, graduation year too early, temporary email, unusual pattern (Isolation Forest), far from normal group (K-Means)"
+APP175,Maryam Khan,test777@yopmail.com,39.58.129.174,HIGH,"impossible age, temporary email, unusual pattern (Isolation Forest), far from normal group (K-Means)"
+APP031,Zaain Iqbal,zain.iqbal402@gmail.com,39.41.28.180,HIGH,"duplicate email, duplicate phone, unusual pattern (Isolation Forest), far from normal group (K-Means)"
+APP108,Zain Iqbal,zain.iqbal402@gmail.com,39.41.28.180,HIGH,"duplicate email, duplicate phone, unusual pattern (Isolation Forest), far from normal group (K-Means)"
+APP137,Maryam Yousafzai,test341@yopmail.com,39.45.40.25,HIGH,"CGPA above 4.0, graduation year too early, temporary email, unusual pattern (Isolation Forest), far from normal group (K-Means)"
+APP128,Sara Afridi,test238@yopmail.com,39.53.202.197,HIGH,"impossible age, graduation year too early, temporary email, unusual pattern (Isolation Forest), far from normal group (K-Means)"
+APP068,Ayesha Butt,user1681@mailinator.com,103.77.12.9,HIGH,"many applications from same IP, form filled too fast, temporary email, unusual pattern (Isolation Forest)"
+APP014,Hamza Butt,hamza.butt333@gmail.com,39.42.16.103,HIGH,"duplicate email, duplicate phone, unusual pattern (Isolation Forest)"
+APP043,Haamza Butt,hamza.butt333@gmail.com,39.42.16.103,HIGH,"duplicate email, duplicate phone, unusual pattern (Isolation Forest)"
+APP122,Maryam Raza,maryam.raza935@gmail.com,39.58.189.57,HIGH,"duplicate email, duplicate phone, unusual pattern (Isolation Forest)"
+APP126,Maaryam Raza,maryam.raza935@gmail.com,39.58.189.57,HIGH,"duplicate email, duplicate phone, unusual pattern (Isolation Forest)"
+APP167,Maryam Malik,user8804@mailinator.com,103.77.12.9,HIGH,"many applications from same IP, form filled too fast, temporary email, unusual pattern (Isolation Forest)"
+APP086,Bilaal Khan,bilal.khan423@gmail.com,39.59.49.55,HIGH,"duplicate email, duplicate phone, unusual pattern (Isolation Forest)"
+APP102,Bilal Khan,bilal.khan423@gmail.com,39.59.49.55,HIGH,"duplicate email, duplicate phone, unusual pattern (Isolation Forest)"
+APP016,Raabia Ahmed,rabia.ahmed219@gmail.com,39.43.44.227,HIGH,"duplicate email, duplicate phone, unusual pattern (Isolation Forest)"
+APP187,Rabia Ahmed,rabia.ahmed219@gmail.com,39.43.44.227,HIGH,"duplicate email, duplicate phone, unusual pattern (Isolation Forest)"
+APP198,Hina Ali,user3816@mailinator.com,103.77.12.9,HIGH,"many applications from same IP, form filled too fast, temporary email, unusual pattern (Isolation Forest)"
+APP054,Farhan Yousafzai,farhan.yousafzai791@gmail.com,39.50.96.54,HIGH,"duplicate email, duplicate phone, unusual pattern (Isolation Forest)"
+APP191,Faarhan Yousafzai,farhan.yousafzai791@gmail.com,39.50.96.54,HIGH,"duplicate email, duplicate phone, unusual pattern (Isolation Forest)"
+APP133,Bilal Ali,user2194@mailinator.com,103.77.12.9,HIGH,"many applications from same IP, form filled too fast, temporary email, unusual pattern (Isolation Forest)"
+APP159,Hina Shah,user7286@mailinator.com,103.77.12.9,HIGH,"many applications from same IP, form filled too fast, temporary email, unusual pattern (Isolation Forest)"
+APP008,Bilal Iqbal,bilal.iqbal103@gmail.com,39.42.228.142,HIGH,"duplicate email, duplicate phone, unusual pattern (Isolation Forest)"
+APP070,Bilaal Iqbal,bilal.iqbal103@gmail.com,39.42.228.142,HIGH,"duplicate email, duplicate phone, unusual pattern (Isolation Forest)"
+APP006,Omar Ali,user6602@mailinator.com,103.77.12.9,HIGH,"many applications from same IP, form filled too fast, temporary email, unusual pattern (Isolation Forest)"
+APP033,Laiba Ahmed,test545@yopmail.com,39.52.248.129,HIGH,"CGPA above 4.0, temporary email, far from normal group (K-Means)"
+APP203,Hamza Iqbal,user4033@mailinator.com,103.77.12.9,MEDIUM,"many applications from same IP, form filled too fast, temporary email"
+APP034,Hinaa Butt,hina.butt31@gmail.com,39.54.46.88,MEDIUM,"duplicate email, duplicate phone"
+APP071,Hina Butt,hina.butt31@gmail.com,39.54.46.88,MEDIUM,"duplicate email, duplicate phone"
+APP081,Amna Iqbal,user5632@mailinator.com,103.77.12.9,MEDIUM,"many applications from same IP, form filled too fast, temporary email"
+APP088,Amna Shah,amna.shah525@gmail.com,39.41.42.108,MEDIUM,far from normal group (K-Means)
+APP062,Amna Ahmed,user3799@mailinator.com,103.77.12.9,MEDIUM,"many applications from same IP, form filled too fast, temporary email"
+APP009,Maryam Raza,user1014@mailinator.com,103.77.12.9,MEDIUM,"many applications from same IP, form filled too fast, temporary email"
+APP199,Omar Malik,omar.malik426@gmail.com,39.59.98.131,MEDIUM,far from normal group (K-Means)
+APP044,Ali Malik,ali.malik651@gmail.com,39.54.237.236,MEDIUM,far from normal group (K-Means)
+APP145,Ayesha Butt,ayesha.butt733@gmail.com,39.42.159.146,MEDIUM,far from normal group (K-Means)
+APP164,Saad Raza,saad.raza84@gmail.com,39.44.247.216,MEDIUM,far from normal group (K-Means)
+APP046,Ayesha Malik,ayesha.malik862@gmail.com,39.55.28.200,MEDIUM,far from normal group (K-Means)
+APP073,Kamran Raza,kamran.raza824@gmail.com,39.53.165.127,MEDIUM,far from normal group (K-Means)
+APP120,Noor Ahmed,noor.ahmed348@gmail.com,39.42.53.132,MEDIUM,far from normal group (K-Means)
+APP151,Sara Khan,sara.khan374@gmail.com,39.40.198.23,MEDIUM,far from normal group (K-Means)
+APP048,Fatima Raza,fatima.raza866@gmail.com,39.56.159.116,MEDIUM,far from normal group (K-Means)
+APP149,Iqra Yousafzai,iqra.yousafzai12@gmail.com,39.58.103.206,MEDIUM,far from normal group (K-Means)
+APP065,Bilal Iqbal,bilal.iqbal875@gmail.com,39.43.32.12,MEDIUM,far from normal group (K-Means)
+APP134,Amna Iqbal,amna.iqbal215@gmail.com,39.54.69.83,MEDIUM,far from normal group (K-Means)
+APP150,Hina Afridi,hina.afridi102@gmail.com,39.41.213.204,MEDIUM,far from normal group (K-Means)
+APP064,Noor Raza,noor.raza446@gmail.com,39.41.59.8,MEDIUM,far from normal group (K-Means)
+APP007,Sara Ahmed,sara.ahmed855@gmail.com,39.46.3.77,MEDIUM,far from normal group (K-Means)
+APP124,Danish Ahmed,danish.ahmed567@gmail.com,39.57.187.128,MEDIUM,far from normal group (K-Means)
+APP154,Noor Yousafzai,noor.yousafzai727@gmail.com,39.47.54.70,MEDIUM,far from normal group (K-Means)
